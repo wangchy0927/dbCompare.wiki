@@ -1,0 +1,2 @@
+暂时只支持Mysql。
+需要修改dbConfig.properties中db1和db2里对应的数据库url等信息。
